@@ -6,122 +6,177 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MOONSTAR ENTERTAINMENT</title>
 <style>
+:root {
+  --blue: #438dff;
+  --light: #8bbaff;
+  --bg: #080b13;
+}
 * { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background: #080d13;
+  background: var(--bg);
   color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
 }
 header {
-  padding: 24px 7%;
+  background: #0b1220;
+  border-bottom: 1px solid #263955;
+  padding: 16px 6%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #101820;
+  flex-wrap: wrap;
+  gap: 15px;
 }
-.logo { color: #a8ed45; font-weight: bold; letter-spacing: 2px; }
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 18px;
-  font-size: 13px;
-}
-.hero {
-  min-height: 440px;
+.brand {
   display: flex;
-  flex-direction: column;
-  justify-content: center;
   align-items: center;
-  text-align: center;
-  padding: 40px 20px;
-  background: linear-gradient(135deg,#101d2b,#142c29,#080d13);
-}
-.hero h1 { font-size: clamp(35px,8vw,65px); margin: 0; }
-.hero p { color: #a8ed45; letter-spacing: 3px; }
-section { padding: 65px 8%; text-align: center; }
-h2 { color: #a8ed45; letter-spacing: 2px; }
-.card {
-  background: #121d27;
-  padding: 28px;
-  border-radius: 12px;
-  margin: 15px auto;
-  max-width: 650px;
-}
-button {
-  background: #a8ed45;
-  color: #101820;
-  border: none;
-  padding: 13px 25px;
-  border-radius: 5px;
+  gap: 12px;
   font-weight: bold;
+  letter-spacing: 2px;
 }
-a { color: #a8ed45; }
+.brand img { width: 45px; height: 45px; object-fit: contain; }
+nav { display: flex; gap: 20px; flex-wrap: wrap; }
+a { color: inherit; text-decoration: none; }
+nav a { color: #b7c1d1; font-size: 13px; }
+nav a:hover { color: var(--light); }
+.hero {
+  text-align: center;
+  padding: 110px 20px;
+  background: radial-gradient(ellipse at top, #183967, #080b13 72%);
+}
+.eyebrow {
+  color: var(--light);
+  letter-spacing: 5px;
+  font-size: 12px;
+}
+h1 {
+  font-size: clamp(38px, 7vw, 76px);
+  line-height: 1.1;
+  letter-spacing: 3px;
+}
+.hero p, .copy {
+  color: #b7c1d1;
+  max-width: 680px;
+  margin: 20px auto;
+}
+.button {
+  display: inline-block;
+  background: var(--blue);
+  padding: 12px 25px;
+  border-radius: 3px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+main { max-width: 1050px; margin: auto; padding: 20px 25px 70px; }
+section { padding: 60px 0; border-bottom: 1px solid #202c3d; }
+.label { color: var(--light); letter-spacing: 4px; font-size: 12px; }
+h2 { letter-spacing: 2px; }
+.artist {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 35px;
+  align-items: center;
+  margin-top: 25px;
+}
+.logo-box {
+  min-height: 190px;
+  background: #111827;
+  border: 1px solid #263955;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+.logo-box img { max-width: 100%; max-height: 180px; object-fit: contain; }
+.socials { display: flex; gap: 20px; color: var(--light); margin-top: 20px; }
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 25px;
+}
+.tile {
+  background: #111827;
+  border: 1px solid #263955;
+  padding: 22px;
+  border-radius: 6px;
+  color: #b7c1d1;
+}
+.tile strong { display: block; color: var(--light); margin-bottom: 8px; }
 footer {
   text-align: center;
   padding: 30px;
-  background: #101820;
-  color: #aaa;
+  color: #8492a8;
+  font-size: 12px;
+}
+@media(max-width:650px) {
+  .artist { grid-template-columns: 1fr; }
+  header { flex-direction: column; align-items: flex-start; }
 }
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">MOONSTAR ENTERTAINMENT</div>
-<nav>
-<a href="#about">ABOUT</a>
-<a href="#artists">ARTISTS</a>
-<a href="#auditions">AUDITIONS</a>
-</nav>
+  <div class="brand">
+    <img src="moonstar-logo.png" alt="Moonstar logo">
+    <span>MOONSTAR ENTERTAINMENT</span>
+  </div>
+  <nav>
+    <a href="#about">ABOUT</a>
+    <a href="#artists">ARTISTS</a>
+    <a href="#future">FUTURE GROUPS</a>
+    <a href="auditions.html">AUDITIONS</a>
+  </nav>
 </header>
 
 <div class="hero">
-<p>WHERE STARS BECOME LEGENDS</p>
-<h1>MOONSTAR<br>ENTERTAINMENT</h1>
-<p>THE NEXT GENERATION STARTS HERE.</p>
+  <div class="eyebrow">MOONSTAR ENTERTAINMENT</div>
+  <h1>WHERE STARS<br>BECOME LEGENDS</h1>
+  <p>Building a home for creativity, talent and the next generation of global artists.</p>
+  <a class="button" href="auditions.html">AUDITIONS</a>
 </div>
 
+<main>
 <section id="about">
-<h2>ABOUT US</h2>
-<div class="card">
-<p>MOONSTAR ENTERTAINMENT is an international entertainment company focused on discovering, developing and promoting the next generation of artists.</p>
-<p>Our mission is to help future stars turn their dreams into reality.</p>
-</div>
+  <div class="label">01 / ABOUT US</div>
+  <h2>A NEW GENERATION OF ARTISTS</h2>
+  <p class="copy">MOONSTAR ENTERTAINMENT is an international entertainment project focused on creativity, performance and bringing artists together. We aim to support future talent and create opportunities for artists around the world.</p>
 </section>
 
 <section id="artists">
-<h2>OUR ARTISTS</h2>
-<div class="card">
-<h3>STARSET</h3>
-<p>Our first girl group under MOONSTAR ENTERTAINMENT.</p>
-<p>More information coming soon.</p>
-<a href="https://www.instagram.com/starset46/">INSTAGRAM</a>
-<br><br>
-<a href="https://www.youtube.com/@ms.town123">YOUTUBE</a>
-</div>
+  <div class="label">02 / OUR ARTISTS</div>
+  <h2>MEET STARSET</h2>
+  <div class="artist">
+    <div class="logo-box">
+      <img src="starset-logo.png" alt="STARSET logo">
+    </div>
+    <div>
+      <h2>STARSET</h2>
+      <p class="copy">STARSET is MOONSTAR ENTERTAINMENT's first girl group project. Follow the group's journey as it develops.</p>
+      <div class="socials">
+        <a href="https://www.instagram.com/starset46/" target="_blank">INSTAGRAM ↗</a>
+        <a href="https://www.youtube.com/@ms.town123" target="_blank">YOUTUBE ↗</a>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section id="auditions">
-<h2>AUDITIONS</h2>
-<div class="card">
-<h3>YOUR JOURNEY STARTS HERE</h3>
-<p>Dream of becoming an idol? Keep an eye out for future MOONSTAR ENTERTAINMENT auditions.</p>
-<p>More audition information coming soon.</p>
-</div>
+<section id="future">
+  <div class="label">03 / THE FUTURE</div>
+  <h2>MORE STORIES TO COME</h2>
+  <p class="copy">STARSET is the beginning. MOONSTAR hopes to introduce more artists and groups in the future.</p>
+  <div class="tiles">
+    <div class="tile"><strong>NEW TALENT</strong>Discovering creative people from around the world.</div>
+    <div class="tile"><strong>NEW GROUPS</strong>Future projects and artist teams are in development.</div>
+    <div class="tile"><strong>GLOBAL COMMUNITY</strong>Connecting artists and fans across borders.</div>
+  </div>
 </section>
+</main>
 
-<section>
-<h2>FUTURE GROUPS</h2>
-<p>New stars. New stories. New beginnings.</p>
-<p>Stay tuned for future announcements.</p>
-</section>
-
-<footer>
-<p>MOONSTAR ENTERTAINMENT</p>
-<p>WHERE STARS BECOME LEGENDS</p>
-<p>© 2026 MOONSTAR ENTERTAINMENT</p>
-</footer>
-
+<footer>© 2026 MOONSTAR ENTERTAINMENT · WHERE STARS BECOME LEGENDS</footer>
 </body>
 </html>
